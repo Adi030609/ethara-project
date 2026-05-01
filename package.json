@@ -1,0 +1,22 @@
+{
+  "name": "project-command-center",
+  "version": "1.0.0",
+  "description": "Role-based project and task management web app with REST APIs and a file-backed NoSQL database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "projects",
+    "tasks",
+    "rbac",
+    "rest-api",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

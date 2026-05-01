@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "id": "usr_af3c91d4a76db966be",
+      "name": "Avery Admin",
+      "email": "avery.043142@example.com",
+      "role": "Admin",
+      "passwordHash": "dd03a165b1dbb001b598dd74df1e467a:2f3775f1080208f89fce6cda2da096701d91a4b165820ee6d9dee9dcb0ffc655",
+      "createdAt": "2026-04-30T23:01:42.903Z"
+    },
+    {
+      "id": "usr_6c20e918d61c0376cb",
+      "name": "Mina Member",
+      "email": "mina.043142@example.com",
+      "role": "Member",
+      "passwordHash": "0a755d9873a069a4e19da03f7462cf40:4d9a3fd35af9832a60bd5af3da3a9d71423457c7011cb2d571262d8f29c484b0",
+      "createdAt": "2026-04-30T23:01:42.979Z"
+    },
+    {
+      "id": "usr_421c132448c6d04776",
+      "name": "John Doe",
+      "email": "jon23@gmail.com",
+      "role": "Member",
+      "passwordHash": "13fa0199b77d308b44157f23e9a538d2:131faa3eb2ee25e5d1020340e77e336c12df014ebc7dbf7d6fce12a9c480dc4c",
+      "createdAt": "2026-05-01T07:06:43.526Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_f97826dace47f43370",
+      "name": "Launch Operations",
+      "description": "Coordinate design, engineering, and release readiness.",
+      "ownerId": "usr_af3c91d4a76db966be",
+      "createdAt": "2026-04-30T23:01:42.987Z",
+      "updatedAt": "2026-04-30T23:01:43.001Z"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "mem_75bf20a79da9b653ed",
+      "projectId": "prj_f97826dace47f43370",
+      "userId": "usr_af3c91d4a76db966be",
+      "createdAt": "2026-04-30T23:01:42.987Z"
+    },
+    {
+      "id": "mem_e515823b00b70576a9",
+      "projectId": "prj_f97826dace47f43370",
+      "userId": "usr_6c20e918d61c0376cb",
+      "createdAt": "2026-04-30T23:01:42.987Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "tsk_a4de02643c90c3b56d",
+      "projectId": "prj_f97826dace47f43370",
+      "title": "Finalize release checklist",
+      "description": "Confirm owners, blockers, QA status, and launch comms.",
+      "assigneeId": "usr_6c20e918d61c0376cb",
+      "status": "done",
+      "priority": "High",
+      "dueDate": "2026-05-04",
+      "createdBy": "usr_af3c91d4a76db966be",
+      "createdAt": "2026-04-30T23:01:43.001Z",
+      "updatedAt": "2026-05-01T09:46:36.053Z"
+    }
+  ]
+}
